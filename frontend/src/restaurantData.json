@@ -1,0 +1,605 @@
+
+{
+  "restaurants": [
+    {
+      "id": "rest-spice-route-biryani",
+      "name": "Deccan Spice & Dum House",
+      "imageUrl": "https://media.istockphoto.com/id/1410130688/photo/mutton-biryani-served-in-a-golden-dish-isolated-on-dark-background-side-view-indian-food.jpg?s=612x612&w=0&k=20&c=ueFrghYZuKAty-rFVe5dtMtNIbn0jaUsSvCUwTVOmd8=",
+      "cuisines": ["Biryani", "North Indian", "Mughlai"],
+      "rating": 4.5,
+      "reviewCount": 2840,
+      "deliveryTimeMins": 35,
+      "costForTwo": 650,
+      "isPureVeg": false,
+      "isOpen": true,
+      "location": "Jubilee Enclave",
+      "tags": ["Bestseller", "Top Rated"],
+      "dishes": [
+        {
+          "id": "dish-sr-01",
+          "restaurantId": "rest-spice-route-biryani",
+          "name": "Hyderabadi Chicken Dum Biryani",
+          "imageUrl": "https://media.istockphoto.com/id/1410130688/photo/mutton-biryani-served-in-a-golden-dish-isolated-on-dark-background-side-view-indian-food.jpg?s=612x612&w=0&k=20&c=ueFrghYZuKAty-rFVe5dtMtNIbn0jaUsSvCUwTVOmd8=",
+          "description": "Long-grain basmati rice layered with saffron-infused chicken marinated overnight in yogurt and roasted spices. Served with mirchi ka salan and burani raita.",
+          "category": "Biryani & Rice",
+          "price": 320,
+          "isVeg": false,
+          "spiceLevel": "Medium",
+          "isBestseller": true,
+          "isAvailable": true,
+          "prepTimeMins": 20,
+          "customizationGroups": [
+            {
+              "name": "Portion Size",
+              "required": true,
+              "options": [
+                { "label": "Single (Serves 1)", "priceDelta": 0 },
+                { "label": "Full (Serves 2)", "priceDelta": 220 },
+                { "label": "Family Pack (Serves 4)", "priceDelta": 540 }
+              ]
+            },
+            {
+              "name": "Add-ons",
+              "required": false,
+              "options": [
+                { "label": "Extra Boiled Egg", "priceDelta": 25 },
+                { "label": "Extra Double Masala", "priceDelta": 40 }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dish-sr-02",
+          "restaurantId": "rest-spice-route-biryani",
+          "name": "Paneer Tikka Dum Biryani",
+          "imageUrl": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=800&auto=format&fit=crop",
+          "description": "Chargrilled cottage cheese cubes folded into fragrant basmati rice with caramelized onions, fresh mint, and aromatic whole spices.",
+          "category": "Biryani & Rice",
+          "price": 290,
+          "isVeg": true,
+          "spiceLevel": "Medium",
+          "isBestseller": true,
+          "isAvailable": true,
+          "prepTimeMins": 20,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-sr-03",
+          "restaurantId": "rest-spice-route-biryani",
+          "name": "Murgh Malai Kebab (6 Pcs)",
+          "imageUrl": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=800&auto=format&fit=crop",
+          "description": "Tender boneless chicken morsels marinated in cream, cashew paste, and mild cardamom, roasted over charcoal.",
+          "category": "Starters",
+          "price": 310,
+          "isVeg": false,
+          "spiceLevel": "Mild",
+          "isBestseller": false,
+          "isAvailable": true,
+          "prepTimeMins": 18,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-sr-04",
+          "restaurantId": "rest-spice-route-biryani",
+          "name": "Butter Chicken Masala",
+          "imageUrl": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=800&auto=format&fit=crop",
+          "description": "Tandoor-roasted chicken tikka simmered in a velvety tomato, butter, and fenugreek gravy.",
+          "category": "Mains",
+          "price": 340,
+          "isVeg": false,
+          "spiceLevel": "Mild",
+          "isBestseller": true,
+          "isAvailable": true,
+          "prepTimeMins": 20,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-sr-05",
+          "restaurantId": "rest-spice-route-biryani",
+          "name": "Dal Makhani",
+          "imageUrl": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800&auto=format&fit=crop",
+          "description": "Whole black lentils slow-cooked overnight with ginger, garlic, butter, and a touch of fresh cream.",
+          "category": "Mains",
+          "price": 250,
+          "isVeg": true,
+          "spiceLevel": "Mild",
+          "isBestseller": false,
+          "isAvailable": true,
+          "prepTimeMins": 15,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-sr-06",
+          "restaurantId": "rest-spice-route-biryani",
+          "name": "Butter Garlic Naan",
+          "imageUrl": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&auto=format&fit=crop",
+          "description": "Leavened clay-oven flatbread brushed with melted butter and topped with finely chopped roasted garlic and coriander.",
+          "category": "Breads",
+          "price": 65,
+          "isVeg": true,
+          "spiceLevel": "None",
+          "isBestseller": false,
+          "isAvailable": true,
+          "prepTimeMins": 10,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-sr-07",
+          "restaurantId": "rest-spice-route-biryani",
+          "name": "Double Ka Meetha",
+          "imageUrl": "https://images.unsplash.com/photo-1666190092159-e8cbf88b0e62?w=800&auto=format&fit=crop",
+          "description": "Traditional Hyderabadi bread pudding soaked in saffron-cardamom milk and garnished with roasted almonds and pistachios.",
+          "category": "Desserts",
+          "price": 130,
+          "isVeg": true,
+          "spiceLevel": "None",
+          "isBestseller": false,
+          "isAvailable": true,
+          "prepTimeMins": 10,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-sr-08",
+          "restaurantId": "rest-spice-route-biryani",
+          "name": "Smoked Jeera Chaas",
+          "imageUrl": "https://images.unsplash.com/photo-1541658016709-82535e94bc69?w=800&auto=format&fit=crop",
+          "description": "Chilled spiced buttermilk tempered with roasted cumin powder, black salt, and fresh mint leaves.",
+          "category": "Beverages",
+          "price": 75,
+          "isVeg": true,
+          "spiceLevel": "None",
+          "isBestseller": false,
+          "isAvailable": true,
+          "prepTimeMins": 5,
+          "customizationGroups": []
+        }
+      ]
+    },
+    {
+      "id": "rest-udupi-tiffin-express",
+      "name": "Sri Krishna Udupi Tiffins",
+      "imageUrl": "https://images.unsplash.com/photo-1630383249896-424e482df921?w=800&auto=format&fit=crop",
+      "cuisines": ["South Indian", "Tiffins", "Beverages"],
+      "rating": 4.7,
+      "reviewCount": 4120,
+      "deliveryTimeMins": 22,
+      "costForTwo": 250,
+      "isPureVeg": true,
+      "isOpen": true,
+      "location": "Gandhi Nagar",
+      "tags": ["Pure Veg", "Fast Delivery", "Top Rated"],
+      "dishes": [
+        {
+          "id": "dish-ut-01",
+          "restaurantId": "rest-udupi-tiffin-express",
+          "name": "Ghee Roast Masala Dosa",
+          "imageUrl": "https://images.unsplash.com/photo-1630383249896-424e482df921?w=800&auto=format&fit=crop",
+          "description": "Crispy fermented rice and lentil crepe roasted in pure cow ghee and stuffed with spiced potato masala. Served with sambar and three chutneys.",
+          "category": "Mains",
+          "price": 115,
+          "isVeg": true,
+          "spiceLevel": "Mild",
+          "isBestseller": true,
+          "isAvailable": true,
+          "prepTimeMins": 12,
+          "customizationGroups": [
+            {
+              "name": "Roast Preference",
+              "required": false,
+              "options": [
+                { "label": "Extra Crispy", "priceDelta": 0 },
+                { "label": "Extra Ghee", "priceDelta": 20 }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dish-ut-02",
+          "restaurantId": "rest-udupi-tiffin-express",
+          "name": "Steamed Idli & Medu Vada Combo",
+          "imageUrl": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=800&auto=format&fit=crop",
+          "description": "Two fluffy steamed rice-lentil cakes paired with one golden crispy lentil doughnut, piping-hot sambar, and coconut chutney.",
+          "category": "Mains",
+          "price": 95,
+          "isVeg": true,
+          "spiceLevel": "Mild",
+          "isBestseller": true,
+          "isAvailable": true,
+          "prepTimeMins": 10,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-ut-03",
+          "restaurantId": "rest-udupi-tiffin-express",
+          "name": "Pesarattu Upma",
+          "imageUrl": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=800&auto=format&fit=crop",
+          "description": "Protein-rich green moong dal dosa filled with savory semolina upma, ginger, and green chilies.",
+          "category": "Mains",
+          "price": 125,
+          "isVeg": true,
+          "spiceLevel": "Medium",
+          "isBestseller": false,
+          "isAvailable": true,
+          "prepTimeMins": 15,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-ut-04",
+          "restaurantId": "rest-udupi-tiffin-express",
+          "name": "Onion Rava Dosa",
+          "imageUrl": "https://images.unsplash.com/photo-1694849789385-95de7426565d?w=800&auto=format&fit=crop",
+          "description": "Lacy, crisp semolina and rice flour crepe studded with caramelized onions, peppercorns, and curry leaves.",
+          "category": "Mains",
+          "price": 120,
+          "isVeg": true,
+          "spiceLevel": "Mild",
+          "isBestseller": false,
+          "isAvailable": true,
+          "prepTimeMins": 14,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-ut-05",
+          "restaurantId": "rest-udupi-tiffin-express",
+          "name": "Mini Ghee Podi Idli (12 Pcs)",
+          "imageUrl": "https://images.unsplash.com/photo-1626074353765-517a681e40be?w=800&auto=format&fit=crop",
+          "description": "Bite-sized steamed idlis tossed generously in roasted gunpowder spice mix and melted ghee.",
+          "category": "Starters",
+          "price": 110,
+          "isVeg": true,
+          "spiceLevel": "Spicy",
+          "isBestseller": true,
+          "isAvailable": true,
+          "prepTimeMins": 10,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-ut-06",
+          "restaurantId": "rest-udupi-tiffin-express",
+          "name": "Curd Rice with Pomegranate",
+          "imageUrl": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&auto=format&fit=crop",
+          "description": "Creamy tempered yogurt rice seasoned with mustard seeds, curry leaves, ginger, and fresh pomegranate pearls.",
+          "category": "Biryani & Rice",
+          "price": 90,
+          "isVeg": true,
+          "spiceLevel": "None",
+          "isBestseller": false,
+          "isAvailable": true,
+          "prepTimeMins": 8,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-ut-07",
+          "restaurantId": "rest-udupi-tiffin-express",
+          "name": "Pineapple Kesari Bath",
+          "imageUrl": "https://images.unsplash.com/photo-1605197161478-08763e9cb2e8?w=800&auto=format&fit=crop",
+          "description": "Warm roasted semolina pudding infused with ripe pineapple chunks, saffron, ghee, and cashews.",
+          "category": "Desserts",
+          "price": 75,
+          "isVeg": true,
+          "spiceLevel": "None",
+          "isBestseller": false,
+          "isAvailable": true,
+          "prepTimeMins": 8,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-ut-08",
+          "restaurantId": "rest-udupi-tiffin-express",
+          "name": "Kumbakonam Filter Coffee",
+          "imageUrl": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=800&auto=format&fit=crop",
+          "description": "Strong Chikmagalur coffee decoction frothed with boiled farm milk, delivered in a spill-proof thermal flask.",
+          "category": "Beverages",
+          "price": 55,
+          "isVeg": true,
+          "spiceLevel": "None",
+          "isBestseller": true,
+          "isAvailable": true,
+          "prepTimeMins": 6,
+          "customizationGroups": [
+            {
+              "name": "Sugar Level",
+              "required": true,
+              "options": [
+                { "label": "Regular Sugar", "priceDelta": 0 },
+                { "label": "Less Sugar", "priceDelta": 0 },
+                { "label": "No Sugar", "priceDelta": 0 }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rest-midnight-smash-burgers",
+      "name": "Midnight Smash & Fries Co.",
+      "imageUrl": "https://media.istockphoto.com/id/618630648/photo/homemade-cheese-smash-burger.jpg?s=612x612&w=0&k=20&c=OGgJ0M1_omgjTOrpz_uRt2S48BiHVUrGNg57Qc4ljuA=",
+      "cuisines": ["Burgers", "American", "Fast Food"],
+      "rating": 4.3,
+      "reviewCount": 960,
+      "deliveryTimeMins": 28,
+      "costForTwo": 500,
+      "isPureVeg": false,
+      "isOpen": true,
+      "location": "Tech Park Corridor",
+      "tags": ["Late Night", "Cloud Kitchen"],
+      "dishes": [
+        {
+          "id": "dish-ms-01",
+          "restaurantId": "rest-midnight-smash-burgers",
+          "name": "Double Truffle Smash Burger",
+          "imageUrl": "https://media.istockphoto.com/id/618630648/photo/homemade-cheese-smash-burger.jpg?s=612x612&w=0&k=20&c=OGgJ0M1_omgjTOrpz_uRt2S48BiHVUrGNg57Qc4ljuA=",
+          "description": "Two crispy-edged smashed tenderloin patties layered with aged cheddar, caramelized onions, pickles, and black truffle aioli on a toasted brioche bun.",
+          "category": "Mains",
+          "price": 289,
+          "isVeg": false,
+          "spiceLevel": "Mild",
+          "isBestseller": true,
+          "isAvailable": true,
+          "prepTimeMins": 16,
+          "customizationGroups": [
+            {
+              "name": "Make it a Meal",
+              "required": false,
+              "options": [
+                { "label": "Add Salted Fries + Coke (330ml)", "priceDelta": 99 },
+                { "label": "Add Peri-Peri Fries + Cold Coffee", "priceDelta": 139 }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dish-ms-02",
+          "restaurantId": "rest-midnight-smash-burgers",
+          "name": "Nashville Hot Crispy Chicken Burger",
+          "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&auto=format&fit=crop",
+          "description": "Buttermilk-brined fried chicken thigh glazed in cayenne chili oil, topped with cool coleslaw and dill pickles.",
+          "category": "Mains",
+          "price": 249,
+          "isVeg": false,
+          "spiceLevel": "Spicy",
+          "isBestseller": true,
+          "isAvailable": true,
+          "prepTimeMins": 18,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-ms-03",
+          "restaurantId": "rest-midnight-smash-burgers",
+          "name": "Crispy Chipotle Paneer Burger",
+          "imageUrl": "https://images.unsplash.com/photo-1550547660-d9450f859349?w=800&auto=format&fit=crop",
+          "description": "Panko-crusted spiced cottage cheese patty with melted mozzarella, iceberg lettuce, and smoky chipotle mayo.",
+          "category": "Mains",
+          "price": 219,
+          "isVeg": true,
+          "spiceLevel": "Medium",
+          "isBestseller": false,
+          "isAvailable": true,
+          "prepTimeMins": 15,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-ms-04",
+          "restaurantId": "rest-midnight-smash-burgers",
+          "name": "Loaded Cheesy Jalapeno Fries",
+          "imageUrl": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800&auto=format&fit=crop",
+          "description": "Skin-on golden fries drenched in warm cheddar cheese sauce, pickled jalapenos, and spring onions.",
+          "category": "Starters",
+          "price": 159,
+          "isVeg": true,
+          "spiceLevel": "Medium",
+          "isBestseller": true,
+          "isAvailable": true,
+          "prepTimeMins": 12,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-ms-05",
+          "restaurantId": "rest-midnight-smash-burgers",
+          "name": "BBQ Glazed Chicken Wings (6 Pcs)",
+          "imageUrl": "https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=800&auto=format&fit=crop",
+          "description": "Crispy fried chicken wings tossed in a smoky, tangy hickory barbecue glaze with a side of ranch dip.",
+          "category": "Starters",
+          "price": 229,
+          "isVeg": false,
+          "spiceLevel": "Mild",
+          "isBestseller": false,
+          "isAvailable": true,
+          "prepTimeMins": 16,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-ms-06",
+          "restaurantId": "rest-midnight-smash-burgers",
+          "name": "Classic Mac & Cheese Bowl",
+          "imageUrl": "https://images.unsplash.com/photo-1543339494-b4cd4f7ba686?w=800&auto=format&fit=crop",
+          "description": "Elbow macaroni baked in a rich three-cheese cream sauce with a toasted herb breadcrumb crust.",
+          "category": "Mains",
+          "price": 209,
+          "isVeg": true,
+          "spiceLevel": "None",
+          "isBestseller": false,
+          "isAvailable": true,
+          "prepTimeMins": 14,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-ms-07",
+          "restaurantId": "rest-midnight-smash-burgers",
+          "name": "Fudgy Walnut Brownie",
+          "imageUrl": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=800&auto=format&fit=crop",
+          "description": "Dense dark chocolate brownie studded with roasted walnuts, best enjoyed warm.",
+          "category": "Desserts",
+          "price": 119,
+          "isVeg": true,
+          "spiceLevel": "None",
+          "isBestseller": false,
+          "isAvailable": true,
+          "prepTimeMins": 8,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-ms-08",
+          "restaurantId": "rest-midnight-smash-burgers",
+          "name": "Belgian Chocolate Thickshake",
+          "imageUrl": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=800&auto=format&fit=crop",
+          "description": "Rich vanilla bean ice cream blended with 70% dark Belgian cocoa and chocolate fudge drizzle.",
+          "category": "Beverages",
+          "price": 169,
+          "isVeg": true,
+          "spiceLevel": "None",
+          "isBestseller": true,
+          "isAvailable": true,
+          "prepTimeMins": 8,
+          "customizationGroups": []
+        }
+      ]
+    },
+    {
+      "id": "rest-wok-and-roll-asian",
+      "name": "Wok & Bamboo Asian Kitchen",
+      "imageUrl": "https://butteroverbae.com/wp-content/uploads/2021/10/chili-garlic-noodles-8.jpg",
+      "cuisines": ["Chinese", "Thai", "Asian"],
+      "rating": 4.4,
+      "reviewCount": 1540,
+      "deliveryTimeMins": 32,
+      "costForTwo": 600,
+      "isPureVeg": false,
+      "isOpen": true,
+      "location": "Lakeview Avenue",
+      "tags": ["Bestseller"],
+      "dishes": [
+        {
+          "id": "dish-wb-01",
+          "restaurantId": "rest-wok-and-roll-asian",
+          "name": "Chilli Garlic Chicken Noodles",
+          "imageUrl": "https://butteroverbae.com/wp-content/uploads/2021/10/chili-garlic-noodles-8.jpg",
+          "description": "Wok-tossed hakka noodles with shredded chicken, bell peppers, bok choy, burnt garlic, and spicy red chili paste.",
+          "category": "Mains",
+          "price": 240,
+          "isVeg": false,
+          "spiceLevel": "Spicy",
+          "isBestseller": true,
+          "isAvailable": true,
+          "prepTimeMins": 16,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-wb-02",
+          "restaurantId": "rest-wok-and-roll-asian",
+          "name": "Crispy Honey Chilli Lotus Stem",
+          "imageUrl": "https://images.unsplash.com/photo-1525755662778-989d0524087e?w=800&auto=format&fit=crop",
+          "description": "Thinly sliced crunchy lotus stem glazed in a sweet, tangy, and fiery sesame-chili honey sauce.",
+          "category": "Starters",
+          "price": 230,
+          "isVeg": true,
+          "spiceLevel": "Medium",
+          "isBestseller": true,
+          "isAvailable": true,
+          "prepTimeMins": 15,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-wb-03",
+          "restaurantId": "rest-wok-and-roll-asian",
+          "name": "Kung Pao Chicken",
+          "imageUrl": "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=800&auto=format&fit=crop",
+          "description": "Diced chicken stir-fried with roasted peanuts, dried red chilies, scallions, and a savory soy-vinegar glaze.",
+          "category": "Mains",
+          "price": 275,
+          "isVeg": false,
+          "spiceLevel": "Medium",
+          "isBestseller": false,
+          "isAvailable": true,
+          "prepTimeMins": 18,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-wb-04",
+          "restaurantId": "rest-wok-and-roll-asian",
+          "name": "Thai Green Curry with Jasmine Rice",
+          "imageUrl": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=800&auto=format&fit=crop",
+          "description": "Aromatic coconut milk curry simmered with lemongrass, kaffir lime, Thai basil, and seasonal vegetables, served with steamed jasmine rice.",
+          "category": "Mains",
+          "price": 295,
+          "isVeg": true,
+          "spiceLevel": "Medium",
+          "isBestseller": true,
+          "isAvailable": true,
+          "prepTimeMins": 20,
+          "customizationGroups": [
+            {
+              "name": "Protein Choice",
+              "required": true,
+              "options": [
+                { "label": "Exotic Vegetables & Tofu", "priceDelta": 0 },
+                { "label": "Sliced Chicken Breast", "priceDelta": 45 },
+                { "label": "Tiger Prawns", "priceDelta": 95 }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dish-wb-05",
+          "restaurantId": "rest-wok-and-roll-asian",
+          "name": "Steamed Chicken & Chive Dim Sum (6 Pcs)",
+          "imageUrl": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?w=800&auto=format&fit=crop",
+          "description": "Delicate translucent dumplings filled with minced chicken, water chestnuts, and fresh chives, served with chili oil.",
+          "category": "Starters",
+          "price": 220,
+          "isVeg": false,
+          "spiceLevel": "Mild",
+          "isBestseller": false,
+          "isAvailable": true,
+          "prepTimeMins": 15,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-wb-06",
+          "restaurantId": "rest-wok-and-roll-asian",
+          "name": "Burnt Garlic Veg Fried Rice",
+          "imageUrl": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=800&auto=format&fit=crop",
+          "description": "Fragrant wok-fried rice tossed with golden-fried garlic flakes, spring onions, french beans, and carrots.",
+          "category": "Biryani & Rice",
+          "price": 210,
+          "isVeg": true,
+          "spiceLevel": "Mild",
+          "isBestseller": false,
+          "isAvailable": true,
+          "prepTimeMins": 14,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-wb-07",
+          "restaurantId": "rest-wok-and-roll-asian",
+          "name": "Date Pancake with Vanilla Ice Cream",
+          "imageUrl": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800&auto=format&fit=crop",
+          "description": "Crispy sesame-crusted pancake filled with sweet mashed dates, paired with a scoop of vanilla ice cream.",
+          "category": "Desserts",
+          "price": 160,
+          "isVeg": true,
+          "spiceLevel": "None",
+          "isBestseller": false,
+          "isAvailable": true,
+          "prepTimeMins": 12,
+          "customizationGroups": []
+        },
+        {
+          "id": "dish-wb-08",
+          "restaurantId": "rest-wok-and-roll-asian",
+          "name": "Thai Iced Lemongrass Tea",
+          "imageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&auto=format&fit=crop",
+          "description": "Brewed black tea infused with fresh crushed lemongrass, lime juice, and lightly sweetened over ice.",
+          "category": "Beverages",
+          "price": 110,
+          "isVeg": true,
+          "spiceLevel": "None",
+          "isBestseller": false,
+          "isAvailable": true,
+          "prepTimeMins": 6,
+          "customizationGroups": []
+        }
+      ]
+    }
+  ]
+}
